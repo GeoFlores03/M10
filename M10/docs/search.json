@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "Essay-on-Shiny-Live.html",
+    "href": "Essay-on-Shiny-Live.html",
+    "title": "Traditional Shiny vs. Shinylive",
+    "section": "",
+    "text": "As we look for more efficient ways to share our marketing tools and data-driven insights, it is important to understand the two primary ways we can deploy Shiny apps: the Traditional method and the newer Shinylive method."
+  },
+  {
+    "objectID": "Essay-on-Shiny-Live.html#the-next-step-in-web-apps-going-serverless",
+    "href": "Essay-on-Shiny-Live.html#the-next-step-in-web-apps-going-serverless",
+    "title": "Traditional Shiny vs. Shinylive",
+    "section": "",
+    "text": "As we look for more efficient ways to share our marketing tools and data-driven insights, it is important to understand the two primary ways we can deploy Shiny apps: the Traditional method and the newer Shinylive method."
+  },
+  {
+    "objectID": "Essay-on-Shiny-Live.html#traditional-shiny-server-side",
+    "href": "Essay-on-Shiny-Live.html#traditional-shiny-server-side",
+    "title": "Traditional Shiny vs. Shinylive",
+    "section": "1. Traditional Shiny (Server-Side)",
+    "text": "1. Traditional Shiny (Server-Side)\nIn the traditional model, the app “lives” on a remote server (such as shinyapps.io or a private Posit Connect server).\n\nHow it works: When a user interacts with the app (e.g., moves a slider), a request is sent over the internet to a remote computer. That computer runs the R code, calculates the result, and sends the updated visuals back to the user’s screen.\nPros: * Power: Can handle massive datasets and complex calculations that require significant RAM.\n\nCode Security: Your source code and data stay on the server and are not fully downloaded by the user.\n\nCons: * Cost/Maintenance: Requires an active R server, which often carries monthly costs.\n\nLatency: There is a slight delay because every interaction must travel to the server and back."
+  },
+  {
+    "objectID": "Essay-on-Shiny-Live.html#shinylive-client-side",
+    "href": "Essay-on-Shiny-Live.html#shinylive-client-side",
+    "title": "Traditional Shiny vs. Shinylive",
+    "section": "2. Shinylive (Client-Side)",
+    "text": "2. Shinylive (Client-Side)\nShinylive is a revolutionary approach that uses a technology called WebAssembly (Wasm) to run R directly inside the user’s web browser.\n\nHow it works: Instead of sending requests to a server, the entire R environment is “shipped” to the user’s browser. Once the page loads, the app runs locally on the user’s own hardware.\nPros: * Serverless Hosting: You can host interactive apps on free, static services like GitHub Pages without an R server.\n\nSpeed: Once the initial load is complete, the app is incredibly responsive because there is no “travel time” to a remote server.\nPrivacy: Since the data is processed locally on the user’s machine, sensitive data doesn’t necessarily have to be uploaded to a cloud server.\n\nCons: * Initial Load Time: The first time a user visits, they have to download the R runtime, which can take a few seconds.\n\nResource Limits: It is limited by the power of the user’s computer; it is not ideal for “Big Data” or extremely heavy simulations."
+  },
+  {
+    "objectID": "Essay-on-Shiny-Live.html#summary-comparison",
+    "href": "Essay-on-Shiny-Live.html#summary-comparison",
+    "title": "Traditional Shiny vs. Shinylive",
+    "section": "Summary Comparison",
+    "text": "Summary Comparison\n\n\n\n\n\n\n\n\nFeature\nTraditional Shiny\nShinylive\n\n\n\n\nExecution Location\nRemote Cloud Server\nUser’s Web Browser\n\n\nHosting Requirements\nActive R Server\nStatic Web Host (GitHub)\n\n\nConnectivity\nConstant Internet Required\nOnly for Initial Page Load\n\n\nIdeal Use Case\nLarge Datasets / Complex Math\nProfessional Portfolios / Interactive Essays"
+  },
+  {
+    "objectID": "Essay-on-Shiny-Live.html#why-this-matters-for-our-team",
+    "href": "Essay-on-Shiny-Live.html#why-this-matters-for-our-team",
+    "title": "Traditional Shiny vs. Shinylive",
+    "section": "Why this matters for our Team",
+    "text": "Why this matters for our Team\nBy using Shinylive, we can integrate interactive dashboards directly into our existing website infrastructure. This allows us to share our data tools more broadly with stakeholders without worrying about server uptime or subscription tiers, making our digital marketing assets more portable and accessible."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home Page",
+    "section": "",
+    "text": "Currently I am a student at Cal Poly Pomona perusing my bachelors degree in business, majoring in marketing. I have gained experience through social media management, and now newly learned data analysis."
+  },
+  {
+    "objectID": "index.html#career-aspirations",
+    "href": "index.html#career-aspirations",
+    "title": "Home Page",
+    "section": "",
+    "text": "Currently I am a student at Cal Poly Pomona perusing my bachelors degree in business, majoring in marketing. I have gained experience through social media management, and now newly learned data analysis."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Home Page",
+    "section": "Skills",
+    "text": "Skills\n\nSocial Media Management (Instagram, TikTok, YouTube)\nR (Programming)\nEfficient in Microsoft (Word, PowerPoint and Excel)\nCanva"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Home Page",
+    "section": "Education",
+    "text": "Education\nAssociate’s Degree | Rio Hondo College, 2021 - 2024\nBachelor’s Degree | Cal Poly Pomona, 2024 - 2026 (Projected)"
+  },
+  {
+    "objectID": "Essay-on-Shiny-App.html",
+    "href": "Essay-on-Shiny-App.html",
+    "title": "Introduction to Web Apps with Shiny",
+    "section": "",
+    "text": "Welcome to the introduction to Shiny, a powerful framework for the R programming language that allows us to turn our data analysis into interactive web applications without needing to know HTML, CSS, or JavaScript.\nAs we move toward more data-driven decision-making, being able to provide stakeholders with “self-service” tools—where they can filter and explore data themselves—is a critical skill."
+  },
+  {
+    "objectID": "Essay-on-Shiny-App.html#overview",
+    "href": "Essay-on-Shiny-App.html#overview",
+    "title": "Introduction to Web Apps with Shiny",
+    "section": "",
+    "text": "Welcome to the introduction to Shiny, a powerful framework for the R programming language that allows us to turn our data analysis into interactive web applications without needing to know HTML, CSS, or JavaScript.\nAs we move toward more data-driven decision-making, being able to provide stakeholders with “self-service” tools—where they can filter and explore data themselves—is a critical skill."
+  },
+  {
+    "objectID": "Essay-on-Shiny-App.html#what-is-a-shiny-app",
+    "href": "Essay-on-Shiny-App.html#what-is-a-shiny-app",
+    "title": "Introduction to Web Apps with Shiny",
+    "section": "1. What is a Shiny App?",
+    "text": "1. What is a Shiny App?\nA Shiny app is fundamentally composed of two parts that talk to each other constantly:\n\nThe User Interface (UI): This is the “face” of the app. It controls the layout and what the user sees (sliders, buttons, and plots).\nThe Server: This is the “brain” of the app. It stays in the background, takes the user’s input, runs the R code, and sends a result back to the UI.\n\nThink of it like a restaurant: The UI is the menu and the waiter, while the Server is the kitchen preparing the meal based on your order."
+  },
+  {
+    "objectID": "Essay-on-Shiny-App.html#the-basic-structure",
+    "href": "Essay-on-Shiny-App.html#the-basic-structure",
+    "title": "Introduction to Web Apps with Shiny",
+    "section": "2. The Basic Structure",
+    "text": "2. The Basic Structure\nEvery Shiny app follows this template. You can copy this into a file named app.R to see it in action:\n```r library(shiny)"
+  }
+]
