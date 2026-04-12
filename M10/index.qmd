@@ -1,0 +1,28 @@
+---
+title: "Home Page"
+image: PhotoM10.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+---
+
+## Career Aspirations
+
+Currently I am a student at **Cal Poly Pomona** perusing my **bachelors degree** in business, majoring in marketing. I have gained experience through **social media management**, and now newly learned **data analysis**. 
+
+## Skills
+
+- Social Media Management (Instagram, TikTok, YouTube)
+
+- R (Programming)
+
+- Efficient in Microsoft (Word, PowerPoint and Excel)
+
+- Canva
+
+## Education
+
+**Associate's Degree** | Rio Hondo College, 2021 - 2024
+
+**Bachelor's Degree** | Cal Poly Pomona, 2024 - 2026 (Projected)

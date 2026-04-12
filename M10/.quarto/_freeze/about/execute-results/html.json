@@ -1,0 +1,17 @@
+{
+  "hash": "dbe187c8be92b5aaa7677d242eb57a16",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Dashboard\"\nformat: \n  dashboard:\n    orientation: columns\n---\n\n## Column {width=60%}\n\n### Marketing Campaign Performance\n\n\n::: {.cell title='Monthly Leads by Channel'}\n::: {.cell-output-display}\n![](about_files/figure-html/unnamed-chunk-1-1.png){width=768}\n:::\n:::\n\n\n### Website Traffic Sources\n\n\n::: {.cell title='Traffic Breakdown'}\n::: {.cell-output-display}\n\n\n|Source         | Users|Conv..Rate |\n|:--------------|-----:|:----------|\n|Direct         |  1200|3.2%       |\n|Organic Search |   850|2.8%       |\n|Social         |   600|4.1%       |\n|Paid Ads       |   300|5.5%       |\n\n\n:::\n:::\n\n\n### Weekly Growth Trend\n\n\n::: {.cell title='Follower Growth (Last 6 Weeks)'}\n::: {.cell-output-display}\n![](about_files/figure-html/unnamed-chunk-3-1.png){width=768}\n:::\n:::\n\n",
+    "supporting": [
+      "about_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

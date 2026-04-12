@@ -1,0 +1,59 @@
+---
+title: "Introduction to Web Apps with Shiny"
+format: html
+---
+
+## Overview
+
+Welcome to the introduction to **Shiny**, a powerful framework for the R programming language that allows us to turn our data analysis into interactive web applications without needing to know HTML, CSS, or JavaScript.
+
+As we move toward more data-driven decision-making, being able to provide stakeholders with "self-service" tools—where they can filter and explore data themselves—is a critical skill.
+
+---
+
+## 1. What is a Shiny App?
+
+A Shiny app is fundamentally composed of two parts that talk to each other constantly:
+
+1.  **The User Interface (UI):** This is the "face" of the app. It controls the layout and what the user sees (sliders, buttons, and plots).
+2.  **The Server:** This is the "brain" of the app. It stays in the background, takes the user's input, runs the R code, and sends a result back to the UI.
+
+Think of it like a restaurant: The **UI** is the menu and the waiter, while the **Server** is the kitchen preparing the meal based on your order.
+
+---
+
+## 2. The Basic Structure
+
+Every Shiny app follows this template. You can copy this into a file named `app.R` to see it in action:
+
+```r
+library(shiny)
+
+# 1. Define UI
+
+ui <- fluidPage(
+    titlePanel("Our First Marketing App"),
+    sidebarLayout(
+        sidebarPanel(
+            selectInput("channel", "Choose a Marketing Channel:", 
+                        choices = c("Social Media", "Email", "SEO"))
+        ),
+        mainPanel(
+            textOutput("statusText")
+        )
+    )
+)
+
+# 2. Define Server logic
+
+server <- function(input, output) {
+    output$statusText <- renderText({
+        paste("Showing data for:", input$channel)
+    })
+}
+
+# 3. Run the App
+
+shinyApp(ui = ui, server = server)
+
+---
