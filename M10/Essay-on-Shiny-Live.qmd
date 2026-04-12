@@ -7,45 +7,43 @@ format: html
 
 As we look for more efficient ways to share our marketing tools and data-driven insights, it is important to understand the two primary ways we can deploy Shiny apps: the **Traditional** method and the newer **Shinylive** method.
 
-
 ## 1. Traditional Shiny (Server-Side)
-In the traditional model, the app "lives" on a remote server (such as shinyapps.io or a private Posit Connect server). 
 
-* **How it works:** When a user interacts with the app (e.g., moves a slider), a request is sent over the internet to a remote computer. That computer runs the R code, calculates the result, and sends the updated visuals back to the user's screen.
-* **Pros:** * **Power:** Can handle massive datasets and complex calculations that require significant RAM.
-    * **Code Security:** Your source code and data stay on the server and are not fully downloaded by the user.
-* **Cons:** * **Cost/Maintenance:** Requires an active R server, which often carries monthly costs.
-    * **Latency:** There is a slight delay because every interaction must travel to the server and back.
+In the traditional model, the app "lives" on a remote server (such as shinyapps.io or a private Posit Connect server).
 
+-   **How it works:** When a user interacts with the app (e.g., moves a slider), a request is sent over the internet to a remote computer. That computer runs the R code, calculates the result, and sends the updated visuals back to the user's screen.
+-   **Pros:** \* **Power:** Can handle massive datasets and complex calculations that require significant RAM.
+    -   **Code Security:** Your source code and data stay on the server and are not fully downloaded by the user.
+-   **Cons:** \* **Cost/Maintenance:** Requires an active R server, which often carries monthly costs.
+    -   **Latency:** There is a slight delay because every interaction must travel to the server and back.
 
 ## 2. Shinylive (Client-Side)
+
 Shinylive is a revolutionary approach that uses a technology called **WebAssembly (Wasm)** to run R directly inside the user's web browser.
 
-* **How it works:** Instead of sending requests to a server, the entire R environment is "shipped" to the user's browser. Once the page loads, the app
-runs locally on the user's own hardware.
+-   **How it works:** Instead of sending requests to a server, the entire R environment is "shipped" to the user's browser. Once the page loads, the app runs locally on the user's own hardware.
 
-* **Pros:** * **Serverless Hosting:** You can host interactive apps on free, static services like **GitHub Pages** without an R server.
+-   **Pros:** \* **Serverless Hosting:** You can host interactive apps on free, static services like **GitHub Pages** without an R server.
 
-    * **Speed:** Once the initial load is complete, the app is incredibly responsive because there is no "travel time" to a remote server.
-    
-    * **Privacy:** Since the data is processed locally on the user's machine, sensitive data doesn't necessarily have to be uploaded to a cloud server.
-    
-* **Cons:** * **Initial Load Time:** The first time a user visits, they have to download the R runtime, which can take a few seconds.
+    -   **Speed:** Once the initial load is complete, the app is incredibly responsive because there is no "travel time" to a remote server.
 
-    * **Resource Limits:** It is limited by the power of the user's computer; it is not ideal for "Big Data" or extremely heavy simulations.
+    -   **Privacy:** Since the data is processed locally on the user's machine, sensitive data doesn't necessarily have to be uploaded to a cloud server.
 
+-   **Cons:** \* **Initial Load Time:** The first time a user visits, they have to download the R runtime, which can take a few seconds.
+
+    -   **Resource Limits:** It is limited by the power of the user's computer; it is not ideal for "Big Data" or extremely heavy simulations.
 
 ## Summary Comparison
 
 | Feature | Traditional Shiny | Shinylive |
-|---------|-------------------|-----------|
+|------------------|----------------------------------|--------------------|
 | **Execution Location** | Remote Cloud Server | User's Web Browser |
 | **Hosting Requirements** | Active R Server | Static Web Host (GitHub) |
 | **Connectivity** | Constant Internet Required | Only for Initial Page Load |
 | **Ideal Use Case** | Large Datasets / Complex Math | Professional Portfolios / Interactive Essays |
 
-
 ## Why this matters for our Team
+
 By using Shinylive, we can integrate interactive dashboards directly into our existing website infrastructure. This allows us to share our data tools more broadly with stakeholders without worrying about server uptime or subscription tiers, making our digital marketing assets more portable and accessible.
 
----
+------------------------------------------------------------------------
