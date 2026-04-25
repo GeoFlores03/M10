@@ -36,7 +36,7 @@ Shinylive is a revolutionary approach that uses a technology called **WebAssembl
 ## Summary Comparison
 
 | Feature | Traditional Shiny | Shinylive |
-|------------------|----------------------------------|--------------------|
+|----|----|----|
 | **Execution Location** | Remote Cloud Server | User's Web Browser |
 | **Hosting Requirements** | Active R Server | Static Web Host (GitHub) |
 | **Connectivity** | Constant Internet Required | Only for Initial Page Load |

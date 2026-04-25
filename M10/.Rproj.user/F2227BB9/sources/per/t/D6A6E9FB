@@ -3,7 +3,7 @@
     "path": "~/Desktop/M10/M10/Essay-on-Shiny-App.qmd",
     "project_path": "Essay-on-Shiny-App.qmd",
     "type": "quarto_markdown",
-    "hash": "416383404",
+    "hash": "172050011",
     "contents": "",
     "dirty": false,
     "created": 1776018392070.0,
@@ -19,14 +19,14 @@
         "scrollLine": "0",
         "docOutlineVisible": "1",
         "rmdVisualCollapsedChunks": "",
-        "rmdVisualModeLocation": "1763:1224.5"
+        "rmdVisualModeLocation": "2:0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1776019915,
+    "lastKnownWriteTime": 1776026842,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1776019915702,
+    "last_content_update": 1776026842613,
     "read_only": false,
     "read_only_alternatives": []
 }

@@ -3,7 +3,7 @@
     "path": "~/Desktop/M10/M10/about.qmd",
     "project_path": "about.qmd",
     "type": "quarto_markdown",
-    "hash": "1644227211",
+    "hash": "476620920",
     "contents": "",
     "dirty": false,
     "created": 1776018432384.0,
@@ -18,14 +18,14 @@
         "rmdVisualCollapsedChunks": "",
         "rmdVisualModeLocation": "45:0",
         "cursorPosition": "43,0",
-        "scrollLine": "42"
+        "scrollLine": "0"
     },
     "folds": "",
-    "lastKnownWriteTime": 1776019723,
+    "lastKnownWriteTime": 1776020866,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1776019723296,
+    "last_content_update": 1776026845351,
     "read_only": false,
     "read_only_alternatives": []
 }
